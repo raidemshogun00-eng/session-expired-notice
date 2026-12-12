@@ -1,14 +1,14 @@
 """Entry for make.fun bounty: Your Session Has Expired: The One-Line Version That Hurts.
 
 Writes exactly one line (at most 199 characters) to /output/entry.txt:
-the expired-session notice, rewritten so the loss feels complete.
+the expired-session notice that preserved the empty box, not the answer.
 """
 
 import os
 
 LINE = (
-    "For your security, this session ended 4 minutes ago. We watched you "
-    "keep typing so the loss would feel complete."
+    "Your session expired mid-2,000-word answer. For security, we "
+    "preserved the empty box."
 )
 
 
